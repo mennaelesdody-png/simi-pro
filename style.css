@@ -1,0 +1,425 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    margin: 20px;
+    padding: 10px;
+
+    overflow-x: hidden;
+
+}
+header{
+    padding: 10px;
+    display: flex;
+     justify-content: space-between;
+    align-items: center;
+}
+.p1 i{
+    color: rgb(61, 61, 245);
+
+}
+nav ul{
+    display: flex;
+    gap: 15px;
+   
+}
+nav ul li a{
+    color: black; 
+}
+.btn1{
+    padding: 10px;
+    background-color: white;
+    border: 1px solid blue;
+    border-radius: 6px;
+    color: blue;
+}
+.btn2{
+    padding: 10px;
+    background-color: rgb(61, 61, 245);
+    color: white;
+    border: 1px solid rgb(61, 61, 245);
+    border-radius: 6px;
+}
+main{
+    width: 80%;
+}
+.v{
+    position: relative;
+}
+.s1{
+    height: 200px;
+    width: 100px;
+}
+.s2{
+    width: 90svw;
+    height: 300px;
+    background-color: rgba(0, 0, 0, 0.309);
+    color: white;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 7px;
+    top: 0;
+}
+.img1{
+    width: 90svw;
+    height: 300px;
+
+}
+.div1{
+    text-align: center;
+    padding: 10px;
+}
+.div2{
+    gap: 10px;
+    border-radius: 3px;
+    background-color: white;
+    color: black;
+    display: flex;
+    flex-wrap: wrap;
+   justify-content: space-between;
+   position: absolute;
+   bottom: -25px;
+   padding: 10px;
+}
+.m3{
+    color: black;
+    height: 30px;
+    background-color: rgba(211, 211, 211, 0.464);
+    border: none;
+    border-radius: 3px;
+}
+.btn3{
+    background-color: rgb(61, 61, 245);
+    color: white;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+.erorr{
+    width: 90svw;
+    height: 40px;
+    background-color: rgb(245, 213, 6);
+    padding: 10px;
+    margin: 140px 0;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.cards{
+    gap: 7px;
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+
+  gap: 20px;
+  width: 90%;
+  margin: auto;
+
+}
+.cardd{
+    width:  200px;
+    height: 250px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.s3 h4{
+    padding: 10px 0;
+}
+.cardd i{
+    color: rgb(234, 188, 8);
+}
+.s3{
+    width: 90svw;
+}
+.cardd img{
+    width: 120px;
+    height: 100px;
+    border-radius: 4px;
+}
+.s4{
+    width: 90svw;
+
+}
+.s5{
+    width: 90svw;
+}
+.div3-1{
+   width: 200px;
+   height: 200px;
+   flex-wrap: wrap;
+   background-color: rgba(0, 0, 0, 0.309);
+   color: white; 
+   display: flex;
+   text-align: center;
+   justify-content: end;
+   align-items: end;
+   position: absolute;
+   
+}
+.div3{
+    gap: 5px;
+    position: relative;
+    padding: 5px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.img2 img{
+    width: 200px;
+    height: 200px;
+}
+.carddd{
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.s6{
+    width: 9svw;
+}
+.cardss{
+    display: flex;
+    padding: 10px;
+    gap: 7px;
+}
+.cardddd{
+   width: 200px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+.cardddd img{
+    width: 200px;
+    height: 100px;
+}
+.s7{
+    width: 90svw;
+    padding: 15px;
+}
+.s77{
+    grid-template-columns: repeat(2,2fr) repeat(2,1fr);
+    grid-template-rows: repeat(2,1fr);
+   
+    display: grid;
+    
+    gap: 10px;
+
+    grid-template-areas: 
+    "cru bea cit cit"
+    "mus bea foo hik"
+    ;
+}
+ /*.s77 img{
+   width: 300px;
+    height: 200px;
+}
+    */
+.mm1{
+     grid-area: cru;
+}
+.mm2{
+     grid-area: mus;
+}
+.mm3{
+     grid-area: cit;
+}
+.mm4{
+     grid-area: foo;
+}
+.mm5{
+     grid-area: hik;
+}
+.mm6{
+     grid-area: bea;
+}
+.s8{
+    width: 90svw;
+}
+.ddiv{
+    display: flex;
+    gap: 5px;
+    justify-content: space-between;
+}
+.s9{
+    width: 90svw;
+    height: 400px;
+    position: relative;
+    padding: 10px;
+}
+.divv img{
+    width: 90svw;
+    height: 300px;
+    border-radius: 5px;
+}
+.diiv h3{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.271);
+    color: white;
+    width: 90svw;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 90px;
+    border-radius: 5px;
+    flex-wrap: wrap;
+}
+.btn4{
+    background-color: rgb(61, 61, 245);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    border: none;
+    position: absolute;
+    bottom: 40%;
+    left: 30px;
+}
+footer{
+    width: 90SVW;
+    height: 400PX;
+    background-color: lightyellow;
+}
+footer h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+.f1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    color: rgb(61, 61, 245);
+}
+.ff{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 25px;
+}
+.f2{
+    width: 250px;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 25px;
+}
+.f2 i{
+    color: rgb(61, 61, 245);
+}
+.f3{
+     width: 250px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 25px;
+}
+.f4{
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 25px;
+}
+/*
+.f4:last-child{
+    color: rgb(61, 61, 245);
+}
+    */
+.f5{
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 25px;
+}
+.fff{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media (max-width: 599px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .s2, .img1, .divv img {
+        width: 100%;
+        height: auto;
+    }
+
+    .div2 {
+        flex-direction: column;
+        width: 90%;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: -50px;
+    }
+
+    .cards, .cardss {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .cardd, .cardddd {
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+        margin: auto;
+    }
+
+    .s77 {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "cru"
+            "mus"
+            "cit"
+            "foo"
+            "hik"
+            "bea";
+        gap: 10px;
+    }
+
+    footer .ff {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+}
